@@ -1,86 +1,90 @@
-# 🇮🇹 Gestione Partita IVA Forfettaria (2025)
+# 🇮🇹 Calcolo Tasse Partita IVA Forfettaria 2025: Gestionale Gratuito e Open Source
 
-Questa è una **Web App semplice e standalone** per la gestione della contabilità di una Partita IVA in regime Forfettario. 
-L'applicazione gira interamente nel browser (lato client) senza bisogno di server o installazioni complesse.
-Tutti i dati vengono salvati localmente nel tuo browser.
+**Gestisci la tua Partita IVA in regime Forfettario in modo semplice, gratuito e sicuro.**
+Questa Web App standalone ti permette di simulare il calcolo delle tasse, monitorare le scadenze fiscali (Saldo e Acconti), gestire le fatture e i bolli, tutto direttamente dal tuo browser. Ideale per Freelance, Professionisti e Ditte Individuali.
 
-## 🚀 Caratteristiche Principali
-
-### 📊 Dashboard e Riepilogo Fiscale
-- **Calcolo in tempo reale** delle tasse basato sul fatturato inserito.
-- **Supporto Regime Forfettario** (configurato per il 2025):
-  - Coefficiente di redditività: **78%** (configurabile).
-  - Imposta sostitutiva: **5%** (configurabile).
-  - Aliquota INPS Gestione Separata: **26.07%**.
-- **Vista Netto Reale**: Calcola quanto ti rimane in tasca dopo aver pagato tutte le tasse stimate.
-- **Accantonamenti**: Possibilità di includere o escludere il calcolo degli acconti per l'anno successivo nell'accantonamento necessario.
-
-### 🧾 Gestione Fatture
-- Inserimento, modifica ed eliminazione delle fatture.
-- Calcolo automatico dell'imposta di bollo (2€) per fatture superiori a 77,47€.
-- Ordinamento automatico per data.
-
-### 🗓️ Scadenze e Acconti
-- **Simulazione Scadenze Fiscali**:
-  - **30 Giugno**: Saldo anno precedente + 1° Acconto anno corrente.
-  - **30 Novembre**: 2° Acconto anno corrente.
-- Monitoraggio dello stato dei pagamenti (Saldato / Da pagare).
-
-### 🏷️ Gestione Bolli
-- Tracciamento trimestrale dell'imposta di bollo sulle fatture.
-- Supporto per la regola del **rinvio sotto i 250€** (cumulo al trimestre successivo).
-
-### 💰 Pagamenti F24
-- Registrazione dei pagamenti F24 effettuati.
-- Deduzione automatica degli importi pagati dal debito calcolato.
-- Supporto per varie tipologie di pagamento (INPS Saldo/Acconti, Imposta Saldo/Acconti, Bolli).
-
-### 💾 Backup e Ripristino
-- **Esporta Dati**: Scarica un file JSON con tutte le tue fatture e pagamenti salvati.
-- **Importa Dati**: Ripristina un backup precedente caricando il file JSON.
+🔗 **[PROVA LA DEMO GRATUITA ONLINE](https://tasse-public.vercel.app/tasse.html)**
+*(Nessuna registrazione richiesta, funziona subito)*
 
 ---
 
-## 🛠️ Installazione e Utilizzo
+## 🚀 Perché usare questo tool?
 
-Non è richiesta alcuna installazione (Node.js, NPM, ecc. non sono necessari per l'utilizzo base).
+Stanco di file Excel complicati o software costosi? Questa soluzione è:
+- **Gratuita e Open Source**: Nessun abbonamento mensile.
+- **Privacy Totale**: I dati rimangono nel tuo browser (`localStorage`), nulla viene inviato a server esterni.
+- **Sempre Aggiornata**: Configurata con le aliquote e scadenze per l'anno **2025**.
 
-1. **Scarica** tutti i file del progetto in una cartella.
-2. **Apri** il file `tasse.html` con un qualsiasi browser moderno (Chrome, Firefox, Safari, Edge).
-3. Inizia ad usare l'app!
+## ✨ Funzionalità Principali
 
-> **Nota**: I dati sono persistenti grazie al `localStorage` del browser. Se cancelli la cache del browser, perderai i dati. **Fai backup regolari** usando il pulsante di download integrato.
+### 📊 Calcolatore Tasse e Netto Reale
+Simula in tempo reale quanto dovrai pagare di tasse in base al tuo fatturato.
+- **Netto Reale**: Scopri esattamente quanto ti rimane in tasca.
+- **Configurazione Fiscale Completa**:
+  - Coefficiente di redditività (es. **78%**).
+  - Imposta sostitutiva (es. **5%** o 15%).
+  - Aliquota **INPS Gestione Separata 2025** (26.07%).
+- **Previsione Accantonamenti**: Calcola quanto mettere da parte per il *Saldo 2025* e gli *Acconti 2026*.
+
+### 🧾 Gestionale Fatture Semplice
+- Inserisci, modifica e organizza le tue fatture.
+- Calcolo automatico **Imposta di Bollo (2€)** per importi > 77,47€.
+- Semplifica la tua contabilità senza fogli di calcolo disordinati.
+
+### 🗓️ Scadenziario Fiscale Intelligente
+Non perdere mai una scadenza. Il sistema simula le date di pagamento:
+- **30 Giugno**: Saldo anno precedente + 1° Acconto.
+- **30 Novembre**: 2° Acconto.
+- Monitora cosa hai già pagato e cosa resta da versare.
+
+### 🏷️ Gestione Bolli Trimestrali
+Tieni traccia dei bolli sulle fatture elettroniche o cartacee.
+- Supporta la regola del **rinvio sotto i 250€**: cumula l'importo al trimestre successivo automaticamente.
+
+### 💾 Backup e Sicurezza Dati
+- **Export JSON**: Scarica un backup completo dei tuoi dati.
+- **Import/Restore**: Ripristina i dati su qualsiasi dispositivo in un secondo.
 
 ---
 
-## ⚙️ Configurazione Tecnica
+## 🛠️ Come si usa (Nessuna Installazione)
 
-Il file `tasse.js` contiene un oggetto `CONFIG` all'inizio del file che puoi modificare per adattare i parametri fiscali alla tua situazione specifica (es. diversi coefficienti di redditività o anni).
+Questa è una **Web App Standalone**: non serve installare nulla.
+
+1. **Usa la versione online**: [Clicca qui](https://tasse-public.vercel.app/tasse.html).
+2. **Oppure scarica il codice**:
+   - Scarica i file di questo repository.
+   - Apri `tasse.html` con Chrome, Firefox, Safari o Edge.
+   - Fatto!
+
+> **Nota Importante**: Cancellando la cache del browser i dati verranno persi. Ricordati di usare la funzione **"Scarica Backup"** regolarmente per salvare una copia dei tuoi dati.
+
+---
+
+## ⚙️ Personalizzazione Aliquote
+
+Sei un Commerciante o Artigiano? Hai un coefficiente diverso?
+Puoi modificare facilmente il file `tasse.js` per adattarlo alla tua Cassa Previdenziale o Codice ATECO:
 
 ```javascript
 const CONFIG = {
-    COEFF_REDDITIVITA: 0.78, // Es. 78% per codici ATECO professionali
-    ALIQUOTA_IMPOSTA: 0.05,  // 5% per start-up (o 15% standard)
-    ALIQUOTA_INPS: 0.2607,   // 26.07% Gestione Separata (2024/2025)
-    SOGLIA_BOLLO: 77.47,
-    IMPORTO_BOLLO: 2.00,
-    ANNO_APERTURA: 2025
+    COEFF_REDDITIVITA: 0.78, // Modifica in base al tuo Codice ATECO
+    ALIQUOTA_IMPOSTA: 0.05,  // 5% (Start-up) o 15%
+    ALIQUOTA_INPS: 0.2607,   // Gestione Separata o tua Cassa
+    // ...
 };
 ```
 
 ---
 
-## 💻 Tecnologie Utilizzate
+## 💻 Stack Tecnologico
 
-Questo progetto è realizzato con un approccio "No-Build":
-- **HTML5 & CSS3**
-- **React 18** (caricato via CDN)
-- **Tailwind CSS** (per lo styling, caricato via CDN)
-- **Babel** (per interpretare JSX nel browser, via CDN)
-
-Questa struttura lo rende estremamente facile da modificare e testare al volo senza bisogno di toolchain complesse.
+Sviluppato con tecnologie moderne "No-Build" per la massima portabilità:
+- **React 18** & **Tailwind CSS** (via CDN).
+- **HTML5** & **Vanilla JS**.
+- Nessun server, nessun database complesso.
 
 ---
 
 ## ⚠️ Disclaimer
-*Questo software è fornito "così com'è" a scopo di utilità personale e non sostituisce la consulenza di un commercialista. Le leggi fiscali cambiano frequentemente; verifica sempre la correttezza delle aliquote e delle scadenze.*
+*Software fornito "così com'è" per scopi di calcolo previsionale e utilità personale. Non sostituisce la consulenza di un commercialista professionista. Verifica sempre le scadenze e gli importi ufficiali.*
